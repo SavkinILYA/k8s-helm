@@ -1,0 +1,9 @@
+nginx:
+  image: nginx
+  tag: "1.25"
+  replicas: 1
+
+multitool:
+  image: wbitt/network-multitool
+  tag: "latest"
+  replicas: 1
